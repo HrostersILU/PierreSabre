@@ -4,7 +4,7 @@ public class Humain {
 
 	private String nom;
 	private String boisson;
-	private int argent;
+	protected int argent;
 	
 	public Humain(String nom, String boisson, int argent) {
 		super();
@@ -25,7 +25,7 @@ public class Humain {
 		return argent;
 	}
 
-	private void parler(String text) {
+	protected void parler(String text) {
 		System.out.println("(" + nom + ") " + text);
 	}
 	
@@ -37,11 +37,11 @@ public class Humain {
 		parler("Mmm, un bon verre de " + boisson + ". GLOUPS !");
 	}
 	
-	private void gagnerArgent(int gain) {
+	protected void gagnerArgent(int gain) {
 		argent += gain;
 	}
 	
-	private void perdreArgent(int perte) {
+	protected void perdreArgent(int perte) {
 		if (perte > argent) {
 			argent = 0;
 		} else {
