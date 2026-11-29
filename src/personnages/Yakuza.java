@@ -1,7 +1,5 @@
 package personnages;
 
-import personnages.Commercant;
-
 public class Yakuza  extends Humain {
 
 	int reputation = 0;
