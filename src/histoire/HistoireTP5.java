@@ -1,6 +1,5 @@
 package histoire;
 
-import personnages.Humain;
 import personnages.Commercant;
 import personnages.Yakuza;
 import personnages.Ronin;
