@@ -3,6 +3,7 @@ package histoire;
 import personnages.Commercant;
 import personnages.Yakuza;
 import personnages.Ronin;
+import personnages.Samourai;
 
 public class HistoireTP5 {
 
@@ -20,6 +21,11 @@ public class HistoireTP5 {
 		marco.listerConaissances();
 		roro.listerConaissances();
 		yaku.listerConaissances();
+		
+		Samourai akimoto = new Samourai("Akimoto", "saké", 80, "Myiamoto");
+		akimoto.faireConaissanceAvec(marco);
+		akimoto.listerConaissances();
+		akimoto.boire("thé");
 	}
 	
 }
