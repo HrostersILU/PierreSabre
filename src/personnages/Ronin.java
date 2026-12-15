@@ -23,12 +23,12 @@ public class Ronin extends Humain {
 			parler("Je t'ai eu petit yakuza!");
 			int gain = adversaire.perdre();
 			argent += gain;
-			honneur += 1;
+			honneur++;
 		} else {
 			parler("J'ai perdu contre ce yakuza, ma bourse et mon honneur vont en prendre un coup.");
 			adversaire.gagner(argent);
 			argent = 0;
-			honneur -= 1;
+			honneur--;
 		}
 	}
 	

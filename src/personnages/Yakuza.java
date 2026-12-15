@@ -17,7 +17,7 @@ public class Yakuza  extends Humain {
 		argent += argentGain;
 		parler("J'ai piqué les " + argentGain + " sous de " + nomMarchand + ", ce qui me fait " + 
 		argent + " sous dans ma poche. Hi ! Hi ! ");
-		reputation += 1;
+		reputation++;
 	}
 
 	protected int getReputation() {
@@ -29,7 +29,7 @@ public class Yakuza  extends Humain {
 		parler("J'ai perdu mon duel et mes " + argent + " sous, snif... J'ai déshonoré le clan de " + clan);
 		argent = 0;
 		if (reputation > 0) {
-			reputation -= 1;
+			reputation--;
 		}
 		return perte;
 	}
@@ -38,7 +38,7 @@ public class Yakuza  extends Humain {
 		parler("Ce ronin pensait vraiment battre " + getNom() + " du clan de " + clan + 
 				" ? J'ai dépouillé de ses " + gain + " sous.");
 		argent += gain;
-		reputation += 1;
+		reputation++;
 	}
 	
 	@Override

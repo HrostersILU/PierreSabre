@@ -4,6 +4,7 @@ import personnages.Commercant;
 import personnages.Yakuza;
 import personnages.Ronin;
 import personnages.Samourai;
+import personnages.Traitre;
 
 public class HistoireTP5 {
 
@@ -26,6 +27,9 @@ public class HistoireTP5 {
 		akimoto.faireConaissanceAvec(marco);
 		akimoto.listerConaissances();
 		akimoto.boire("thé");
+		
+		Traitre masako = new Traitre("Masako", "whisky", 100, "Myiamoto");
+		masako.direBonjour();
 	}
 	
 }

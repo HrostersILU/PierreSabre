@@ -5,12 +5,11 @@ public class Humain {
 	private String nom;
 	private String boisson;
 	protected int argent;
-	private int nombreConaissances = 0;
-	private int nbMaxConaissances = 30;
-	private Humain[] memoire = new Humain[nbMaxConaissances];
+	protected int nombreConaissances = 0;
+	protected int nbMaxConaissances = 30;
+	protected Humain[] memoire = new Humain[nbMaxConaissances];
 	
 	public Humain(String nom, String boisson, int argent) {
-		super();
 		this.nom = nom;
 		this.boisson = boisson;
 		this.argent = argent;
@@ -62,7 +61,7 @@ public class Humain {
 		}
 	}
 	
-	private void memoriser(Humain nouvConnaissance) {
+	protected void memoriser(Humain nouvConnaissance) {
 		if (nombreConaissances < nbMaxConaissances) {
 			memoire[nombreConaissances] = nouvConnaissance;
 			nombreConaissances++;
